@@ -1,6 +1,5 @@
 import Repository from '../Repository'
 
-
 export interface IFindBySystemArguments {
   tool?: any
   tools?: any[]
@@ -11,9 +10,11 @@ export interface IFindBySystemArguments {
   from?: string
 }
 
+export type TUptimeAnalyticsDays = 7 | 30
+
 export interface IUptimeAnalyticsArguments {
   tool?: string
-  days?: '7' | '30'
+  days?: TUptimeAnalyticsDays
 }
 
 
